@@ -1,0 +1,22 @@
+WSC DATA EDITOR PRO — SITE PARA GOOGLE CHROME
+
+NOVIDADES NESTA VERSÃO
+- Nova Central de downloads/extração para ZIP, RAR, 7Z, TAR, GZ, BZ2 e XZ usando LibArchive no navegador (biblioteca externa/CDN; internet necessária para RAR/7Z etc.).
+- Pesquisa de jogadores por nome entre jogadores que já foram adicionados ao projeto.
+- Painel de referência das novidades WSC 2026.15: Data Packs completos, troféus personalizados, Brasil 2027, escolha por estado, Real e simulação moderna.
+- Mantém as páginas originais do editor.
+
+IMPORTANTE SOBRE A EXTRAÇÃO
+- ZIP usa o extrator local já existente.
+- Outros formatos dependem da biblioteca LibArchive e de conexão com a internet.
+- A tela lista os itens extraídos; para arquivos grandes, criptografados ou formatos incomuns, pode falhar devido a memória/suporte.
+- APK/XAPK/OBB podem ser inspecionados como arquivos, mas não são instalados pelo Chrome.
+
+PESQUISA DE JOGADORES
+Pesquisa apenas jogadores que já estão incluídos nos passos/alterações do projeto. Não é uma base global de jogadores automática.
+
+WSC 2026.15
+O painel resume informações anunciadas para a versão 2026.15. Campos internos de Data Pack devem ser confirmados no DataPackStudio e no template oficial antes de exportar.
+
+PUBLICAR
+Extraia o ZIP e envie os arquivos para a raiz do repositório GitHub Pages. Faça backup antes de substituir. Abra o site no Chrome após o Pages publicar.
